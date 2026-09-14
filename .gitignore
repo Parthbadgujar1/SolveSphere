@@ -1,0 +1,72 @@
+# Python Bytecode & Caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+backend/venv/
+
+# Dependencies & Build Outputs
+node_modules/
+frontend/dist/
+dist/
+frontend/.next/
+frontend/out/
+*.db
+*.sqlite3
+
+# Environment & Credentials
+.env
+.env.*
+!.env.example
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+
+# Redundant friend-fork backups (keep out of repo)
+solvesphere99-main.zip
+solvesphere-main.zip
+
+# Alternate Django backend (kept local, not part of the FastAPI SIH stack)
+/backend-django/
+
+# Runtime logs
+*.log
+*.log.err
+
+# User uploads (local runtime data)
+/storage/uploads/
+
+# Alternate Django backend (not part of the FastAPI SIH stack)
+backend-django/
+
+# Runtime-generated uploads & logs
+/storage/uploads/
+ssl_addT*.log
+*.log.err
+uvicorn.log
+uvicorn.log.err
+backend/uvicorn.log
+backend/uvicorn.log.err
+
+# Runtime artifacts: uploads + logs (not source)
+backend/storage/uploads/
+storage/uploads/
+*.log
+*.log.err
+vite.log
+vite.log.err
+uvicorn.log
+uvicorn.log.err
+
+backend/storage/uploads/
+vite.log
+vite.log.err
+backend/uvicorn.log
+backend/uvicorn.log.err
+
+frontend/vite.log
+frontend/vite.log.err
