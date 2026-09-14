@@ -1,0 +1,48 @@
+openapi: 3.0.3
+info:
+  title: SICP API
+  version: 1.0.0
+servers:
+  - url: /api/v1
+paths:
+  /challenges:
+    post:
+      summary: Create challenge draft
+    get:
+      summary: List challenges
+  /challenges/{id}/submit:
+    post:
+      summary: Submit challenge
+  /gov/challenges/{id}/verify:
+    post:
+      summary: Verify challenge
+  /ai/challenges/{id}/analyze:
+    post:
+      summary: Start AI analysis
+  /ai/challenges/{id}/duplicates:
+    get:
+      summary: Get duplicate candidates
+  /ai/challenges/{id}/institution-recommendations:
+    get:
+      summary: Get institution recommendations
+  /proposals:
+    post:
+      summary: Submit solution proposal
+  /partnerships:
+    post:
+      summary: Create partnership request
+  /projects/{id}/milestones:
+    post:
+      summary: Add milestone
+  /analytics/overview:
+    get:
+      summary: Government overview analytics
+  /notifications:
+    get:
+      summary: List notifications
+  /health/live:
+    get:
+      summary: Liveness
+  /health/ready:
+    get:
+      summary: Readiness

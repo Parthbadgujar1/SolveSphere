@@ -1,0 +1,13 @@
+title,description,expected_domain,expected_priority,expected_department,reviewer_approved
+Severe waterlogging near school gate after heavy rain,Drainage channels clogged causing SEVERE water accumulation at ABC School entrance,Environment,HIGH,Department of Environment,true
+Potholes accumulation causing traffic delays on main highway,Deep potholes and CRITICAL road damage causing accidents on the main highway,Urban Infrastructure,HIGH,Department of Urban Infrastructure,true
+Primary healthcare center facing shortage of basic medicines,Emergency shortage of essential medicines at the district PHC,Healthcare,HIGH,Department of Health,true
+Rural drinking water pipeline leakage in sector 4,SEVERE contamination risk from leaking drinking water pipeline in sector 4,Environment,HIGH,Department of Rural Water Supply,true
+Public school building roof repair needed for classroom 3,Minor roof leakage in classroom 3 of the public school needs repair,Education,LOW,Department of Education,true
+Streetlights not working along central market corridor,Street lighting failure causing inconvenience along central market corridor,Urban Infrastructure,MEDIUM,Department of Urban Infrastructure,true
+Lack of ramp accessibility at district central library,Missing wheelchair ramp at district central library blocks disabled access,Accessibility,MEDIUM,Department of Social Welfare,true
+Crop pest outbreak affecting tomato farmers in ward 12,SEVERE pest outbreak destroying tomato crops in ward 12,Agriculture,HIGH,Department of Agriculture,true
+Bus transit frequency shortage during peak student morning hours,Bus frequency shortage causing low convenience during peak student hours,Urban Infrastructure,MEDIUM,Department of Transport,true
+Waste segregation non-compliance in local housing society,Minor waste segregation non-compliance in local housing society,Sanitation,LOW,Department of Sanitation,true
+Solar panel grid deficit at community health centre,Electricity grid failure expected at community health centre solar panels,Energy,MEDIUM,Department of Energy,true
+Bridge structural damage near market area,CRITICAL structural collapse risk on the market bridge after heavy vehicles,Urban Infrastructure,HIGH,Department of Urban Infrastructure,true

@@ -1,0 +1,18 @@
+erDiagram
+    USERS ||--o{ CHALLENGES : submits
+    USERS ||--o{ AUDIT_LOGS : creates
+    ORGANIZATIONS ||--o{ DEPARTMENTS : contains
+    ORGANIZATIONS ||--o{ PARTNERSHIPS : participates
+    CHALLENGES ||--o{ CHALLENGE_MEDIA : has
+    CHALLENGES ||--o{ CHALLENGE_STATUS_HISTORY : tracks
+    CHALLENGES ||--o{ AI_ANALYSES : analyzed_by
+    CHALLENGES ||--o{ SIMILARITY_RESULTS : compares
+    CHALLENGES ||--o{ PROPOSALS : receives
+    UNIVERSITIES ||--o{ DEPARTMENTS : has
+    DEPARTMENTS ||--o{ EXPERTISE : provides
+    PROJECTS ||--o{ MILESTONES : contains
+    PROJECTS ||--o{ PARTNERSHIPS : supported_by
+    PROJECTS ||--o{ IMPACT_METRICS : measures
+    PROJECTS ||--o{ TEAMS : uses
+    TEAMS ||--o{ TEAM_MEMBERS : has
+    USERS ||--o{ TEAM_MEMBERS : joins

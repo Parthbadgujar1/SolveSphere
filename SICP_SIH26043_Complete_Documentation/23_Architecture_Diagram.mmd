@@ -1,0 +1,24 @@
+flowchart TB
+    C[Citizen / Community] --> UI[Responsive Web / PWA]
+    G[Government] --> UI
+    U[University] --> UI
+    I[Industry / Startup / CSR] --> UI
+
+    UI --> API[FastAPI Modular Backend]
+    API --> M1[Module 1: Challenge & Citizen]
+    API --> M2[Module 2: AI Intelligence]
+    API --> M3[Module 3: Collaboration & Lifecycle]
+
+    M1 --> DB[(PostgreSQL)]
+    M2 --> DB
+    M3 --> DB
+
+    DB --> V[(pgvector)]
+    API --> R[Redis / Background Workers]
+    M2 --> LLM[Hosted LLM API]
+    M2 --> EMB[Local Embedding Model]
+    M1 --> S[(Private Object Storage)]
+
+    R --> N[Notifications]
+    R --> RT[Real-time Events]
+    RT --> D[Live Government / Institution Dashboards]
